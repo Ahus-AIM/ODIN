@@ -1,0 +1,23 @@
+[project]
+name = "odin-pathology"
+version = "0.1.0"
+description = "LeJEPA continued pretraining for pathology tile encoders"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "pillow>=11",
+    "safetensors>=0.5",
+    "timm==1.0.20",
+    "torch==2.10.0",
+    "torchvision==0.25.0",
+]
+
+[project.scripts]
+odin = "odin.train:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.15"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
